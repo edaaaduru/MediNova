@@ -1,7 +1,7 @@
 """Tasarım ekranlarındaki fotoğrafları kırpıp WebP ve AVIF olarak kaydeder.
 
-Kaynak düz PDF ekranı olduğu için çözünürlük ekrandaki boyutla sınırlıdır.
-Özgün PSD / fotoğraflar geldiğinde bu dosyalar aynı adlarla değiştirilmelidir.
+Çözünürlük, tasarım ekranındaki boyutla sınırlıdır.
+Özgün fotoğraflar eklenirse bu dosyalar aynı adlarla değiştirilmelidir.
 Çalıştırma: python3 scripts/images.py   (Pillow >= 11.3 gerekir)
 """
 from pathlib import Path

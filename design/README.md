@@ -1,7 +1,6 @@
 # Tasarım referansları
 
-Bu klasördeki ekranlar `MediNova_Tasarim_Gorselleri.pdf` dosyasından çıkarıldı.
-PDF düz görüntü içerir; düzenlenebilir PSD katmanları bu depoda **yoktur**.
+Bu klasörde projenin tasarım ekranları ve stil rehberi bulunur.
 
 ## Ekranlardan ölçülen değerler
 

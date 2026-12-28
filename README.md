@@ -84,7 +84,7 @@ Tasarımla ortalama piksel farkı (`python3 scripts/compare.py`):
 
 ## Tasarımdan bilinen farklar
 
-- Depoda PSD yoktur; ölçüler PDF ekranlarından alındı. Fotoğraflar da bu ekranlardan kırpıldığı için yüksek çözünürlüklü ekranlarda yumuşak görünür.
+- Fotoğraflar tasarım ekranlarından kırpıldığı için yüksek çözünürlüklü ekranlarda yumuşak görünür.
 - Takvimde geçmiş aya dönüş düğmesi ve doktorun çalışmadığı günler pasif görünür.
 - Logo alt yazısı okunabilirlik için 10,5 px yerine 11 px yapıldı.
 - 768 px düzeni, doktor profili, başarı ekranları ve mobil sayfaların alt bölümleri tasarımda yoktu; aynı stil rehberiyle tamamlandı.
