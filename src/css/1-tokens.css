@@ -1,5 +1,5 @@
 /* Tasarım değişkenleri. Kaynak: stil rehberi (design/04-stil-rehberi.webp). */
-:root {
+:root, ::backdrop {
   /* Stil rehberindeki beş ana renk */
   --color-primary: #167d8d;
   --color-mint: #80cdbb;
@@ -25,9 +25,9 @@
   --font: Arial, "Liberation Sans", Helvetica, sans-serif;
   --text-h1: 2rem;
   --lh-h1: 2.3125rem;
-  --text-h2: 1.5rem;
+  --text-h2: 1.45rem;
   --lh-h2: 1.875rem;
-  --text-page-title: 1.875rem;
+  --text-page-title: 2rem;
   --text-card-title: 1.0625rem;
   --text-panel-title: 1.1875rem;
   --text-body: 1rem;
@@ -78,6 +78,6 @@
     --lh-h1: 4.75rem;
     --text-h2: 2.1875rem;  /* 35 / 40 px */
     --lh-h2: 2.5rem;
-    --text-page-title: 3.25rem;
+    --text-page-title: 3.2rem;
   }
 }
