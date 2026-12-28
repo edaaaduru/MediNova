@@ -33,7 +33,7 @@ export const button = ({ label, to, before = '', after = '', variant = 'primary'
   return to ? `<a class="btn btn-${variant}" href="${to}" ${attrs}>${inner}</a>` : `<button class="btn btn-${variant}" ${attrs}>${inner}</button>`;
 };
 
-export const logo = (ctx) => `<a class="logo" href="${pageHref(ctx, 'home')}" aria-label="MediNova – ${esc(text[ctx.lang].nav.home)}">
+export const logo = (ctx) => `<a class="logo" href="${pageHref(ctx, 'home')}">
   ${icon('heart')}<span class="logo-text"><b>Medi<span>Nova</span></b><small>${text[ctx.lang].brandSub}</small></span></a>`;
 
 const links = (ctx, keys) => keys.map((k) => `<li><a href="${pageHref(ctx, k)}" ${ctx.page === k ? 'aria-current="page"' : ''}>${esc(text[ctx.lang].nav[k])}</a></li>`).join('');

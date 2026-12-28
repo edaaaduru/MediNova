@@ -33,7 +33,7 @@
 .logo-text { display: grid; }
 .logo b { color: var(--color-ink); font-size: 1.5rem; line-height: 1.625rem; letter-spacing: -0.05em; }
 .logo b span { color: var(--color-primary); }
-.logo small { font-size: 0.6563rem; line-height: 0.875rem; font-weight: 700; letter-spacing: 0.12em; color: var(--color-muted); }
+.logo small { font-size: 0.6875rem; line-height: 0.875rem; font-weight: 700; letter-spacing: 0.085em; color: var(--color-muted); }
 
 /* Üst başlık */
 .site-header { background: var(--color-white); border-bottom: 1px solid var(--color-line-soft); }

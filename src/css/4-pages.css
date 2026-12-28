@@ -155,7 +155,7 @@
 /* 404 */
 body[data-page="notFound"] main { display: grid; }
 .not-found { display: grid; align-content: center; padding-block: var(--space-6); background: var(--color-soft); text-align: center; }
-.not-found .code { font-size: clamp(7rem, 28vw, 12rem); line-height: 1.08; font-weight: 700; letter-spacing: -0.04em; color: var(--color-primary); animation: rise var(--slow) var(--ease) both; }
-.not-found h1 { font-size: clamp(1.75rem, 5vw, 2.75rem); line-height: 1.2; }
+.not-found .code { font-size: clamp(7rem, 28vw, 12rem); line-height: 1.06; font-weight: 700; letter-spacing: 0; color: var(--color-primary); animation: rise var(--slow) var(--ease) both; }
+.not-found h1 { font-size: clamp(1.75rem, 5vw, 2.7rem); line-height: 1.2; }
 .not-found h1 + p { margin: 0.625rem 0 1.3125rem; color: var(--color-muted); }
 @media (min-width: 64rem) { .not-found { min-height: 36.875rem; } }

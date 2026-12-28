@@ -25,7 +25,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   outline: 3px solid var(--color-primary-dark);
   outline-offset: 3px;
 }
-main:focus, [tabindex="-1"]:focus { outline: none; }
+main:focus, dialog:focus, [tabindex="-1"]:focus { outline: none; }
 
 .container {
   width: 100%;
