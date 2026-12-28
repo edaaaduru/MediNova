@@ -1,0 +1,13 @@
+{
+  "name": "medinova",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MediNova – Akıllı Klinik: Grafik Animasyon 1 final projesi (kurgusal klinik)",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node scripts/serve.mjs",
+    "test": "node --test tests/"
+  }
+}
