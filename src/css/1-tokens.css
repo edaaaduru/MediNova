@@ -1,0 +1,83 @@
+/* Tasarım değişkenleri. Kaynak: stil rehberi (design/04-stil-rehberi.webp). */
+:root {
+  /* Stil rehberindeki beş ana renk */
+  --color-primary: #167d8d;
+  --color-mint: #80cdbb;
+  --color-white: #ffffff;
+  --color-soft: #e8f5f2;
+  --color-ink: #20333b;
+
+  /* Ekranlarda görülen yardımcı tonlar */
+  --color-primary-dark: #115e6b;
+  --color-muted: #52656c;
+  --color-line: #cfdcd9;
+  --color-line-soft: #dfeae7;
+  --color-field-line: #a9b9b6;
+  --color-footer: #f3faf8;
+  --color-disabled: #d9e3e1;
+  --color-day-off: #87979b;
+  --color-error: #a3262a;
+  --color-scrim: rgb(32 51 59 / 0.76);
+  --gradient-hero: linear-gradient(115deg, #e8f5f2 0%, #f0faf9 58%, #cff1e7 100%);
+  --gradient-band: linear-gradient(110deg, #e8f5f2 0%, #d3f1e9 100%);
+
+  /* Yazı */
+  --font: Arial, "Liberation Sans", Helvetica, sans-serif;
+  --text-h1: 2rem;
+  --lh-h1: 2.3125rem;
+  --text-h2: 1.5rem;
+  --lh-h2: 1.875rem;
+  --text-page-title: 1.875rem;
+  --text-card-title: 1.0625rem;
+  --text-panel-title: 1.1875rem;
+  --text-body: 1rem;
+  --lh-body: 1.5625rem;
+  --text-small: 0.875rem;
+  --tracking-tight: -0.02em;
+
+  /* Boşluk ölçeği: 8 / 16 / 24 / 32 / 48 / 64 */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4rem;
+  --section: 2.375rem;
+  --gutter: 1.25rem;
+  --grid-gap: 1.5rem;
+  --container: 80rem;
+
+  /* Köşe, gölge, kontrol */
+  --radius-control: 9px;
+  --radius-card: 14px;
+  --shadow-card: 0 10px 26px rgb(32 51 59 / 0.07);
+  --tap: 2.75rem;
+  --control: 3rem;
+
+  /* Hareket */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --fast: 160ms;
+  --slow: 420ms;
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --gutter: 2rem;
+    --text-h1: 2.75rem;
+    --lh-h1: 3.1875rem;
+    --text-h2: 2rem;
+    --lh-h2: 2.375rem;
+    --text-page-title: 2.75rem;
+    --section: 3.625rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --text-h1: 4.125rem;   /* 66 / 76 px */
+    --lh-h1: 4.75rem;
+    --text-h2: 2.1875rem;  /* 35 / 40 px */
+    --lh-h2: 2.5rem;
+    --text-page-title: 3.25rem;
+  }
+}
