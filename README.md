@@ -4,7 +4,7 @@ Grafik Animasyon 1 dersi final projesi. Tasarım ekranlarından geliştirilen, T
 
 > **Kurgusaldır.** Gerçek bir klinik değildir, gerçek randevu almaz, tıbbi tavsiye vermez. Formlara gerçek kişisel bilgi yazmayın.
 
-**Canlı site:** _henüz yayınlanmadı – aşağıdaki “Yayınlama” adımlarından sonra bağlantıyı buraya ekleyin_
+**Canlı site:** https://medinova-klinik.netlify.app/
 
 ## Özellikler
 
