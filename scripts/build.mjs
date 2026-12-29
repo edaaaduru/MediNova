@@ -1,5 +1,5 @@
 // Bağımlılıksız derleyici: src/ → dist/
-// SITE_URL: canlı adres (ör. https://kullanici.github.io/medinova/). Canonical, sitemap ve OG için gerekir.
+// SITE_URL: canlı adres. Netlify'da kendiliğinden URL değişkeninden alınır. Canonical, sitemap ve OG için gerekir.
 import { cp, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,7 +9,7 @@ import { pages } from '../src/pages.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
-const site = (process.env.SITE_URL || 'http://localhost:4173/').replace(/\/*$/, '/');
+const site = (process.env.SITE_URL || (process.env.NETLIFY && process.env.URL) || 'http://localhost:4173/').replace(/\/*$/, '/');
 const write = async (name, data) => { const p = join(dist, name); await mkdir(dirname(p), { recursive: true }); await writeFile(p, data); };
 const concat = async (dir) => (await Promise.all((await readdir(join(root, dir))).sort().map((f) => readFile(join(root, dir, f), 'utf8')))).join('\n');
 

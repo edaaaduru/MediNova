@@ -1,4 +1,4 @@
-// Yerel önizleme sunucusu: http://localhost:4173 (404 sayfasını GitHub Pages gibi sunar)
+// Yerel önizleme sunucusu: http://localhost:4173 (404 sayfasını Netlify gibi sunar)
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { extname, join, normalize } from 'node:path';

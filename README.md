@@ -37,18 +37,13 @@ python3 tests/tarayici.py    # tarayıcı testleri (pip install playwright pillo
 | `design/` | Tasarım referans ekranları ve ölçüler |
 | `docs/karsilastirma/` | Tasarım (sol) ve site (sağ) ekran görüntüleri |
 
-## Yayınlama (GitHub Pages, ücretsiz)
+## Yayınlama (Netlify, ücretsiz plan)
 
-1. GitHub'da `medinova` adında boş ve **Public** bir depo açın (README eklemeyin).
-2. Depoda **Settings → Pages → Source: GitHub Actions** seçin.
-3. Bu klasörde çalıştırın:
-   ```bash
-   git remote add origin https://github.com/KULLANICI/medinova.git
-   git push -u origin main
-   ```
-4. **Actions** sekmesindeki akış bitince site `https://KULLANICI.github.io/medinova/` adresinde açılır. Adresi bu dosyaya ekleyin.
+1. Netlify'da **Add new project → Import an existing project → GitHub** yolunu izleyip bu depoyu seçin.
+2. Derleme ayarları `netlify.toml` dosyasından okunur: komut `npm test && npm run build`, klasör `dist`.
+3. `main` dalına gönderilen her commit siteyi yeniden yayınlar.
 
-`robots.txt` yalnızca alan adının kökünde geçerlidir; `github.io/medinova/` altında arama motorları dosyayı okumayabilir. Sitemap'i Google Search Console'a elle ekleyebilirsiniz.
+Canonical, sitemap ve Open Graph adresleri Netlify'ın verdiği site adresiyle üretilir. Site adı değişirse yeniden yayınlayın.
 
 ## Test sonuçları
 
