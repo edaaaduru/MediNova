@@ -71,7 +71,7 @@ Tasarımla ortalama piksel farkı (`python3 scripts/compare.py`):
 | ana-sayfa | %1.09 |
 | doktorlarimiz | %0.87 |
 | akilli-randevu | %1.19 |
-| iletisim | %0.93 |
+| iletisim | %1.40 |
 | 404 | %0.98 |
 | mobil-ana-sayfa | %1.99 |
 | mobil-menu | %0.49 |
@@ -81,6 +81,7 @@ Tasarımla ortalama piksel farkı (`python3 scripts/compare.py`):
 
 - Fotoğraflar tasarım ekranlarından kırpıldığı için yüksek çözünürlüklü ekranlarda yumuşak görünür.
 - Takvimde geçmiş aya dönüş düğmesi ve doktorun çalışmadığı günler pasif görünür.
+- İletişim sayfasına tasarımda olmayan örnek adres, telefon ve e-posta eklendi; bilgiler kurgusaldır.
 - Logo alt yazısı okunabilirlik için 10,5 px yerine 11 px yapıldı.
 - 768 px düzeni, doktor profili, başarı ekranları ve mobil sayfaların alt bölümleri tasarımda yoktu; aynı stil rehberiyle tamamlandı.
 

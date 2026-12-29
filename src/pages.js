@@ -94,7 +94,7 @@ export function contact(ctx) {
   const t = text[ctx.lang]; const c = t.contact;
   return `${pageBand({ title: c.title, body: c.body, iconName: 'mail' })}
 <section class="section" aria-label="${esc(c.title)}"><div class="container contact-row">
-  <div class="contact-panel"><span class="badge">${icon('mail')}</span><h2>${esc(c.panel)}</h2><p>${esc(c.panelBody)}</p><h3>${esc(c.hours)}</h3><p>${esc(c.hoursBody)}</p></div>
+  <div class="contact-panel"><span class="badge">${icon('mail')}</span><h2>${esc(c.panel)}</h2><p>${esc(c.panelBody)}</p><h3>${esc(c.hours)}</h3><p>${esc(c.hoursBody)}</p><h3>${esc(c.details)}</h3><dl>${c.detailList.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></div>
   <div class="card contact-card">
   <form id="iletisim" novalidate>
     ${field({ id: 'ad', label: t.fields.first, rule: 'name', auto: 'given-name' })}
